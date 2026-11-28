@@ -1,0 +1,8 @@
+DISPLAY_NAME=backbone
+MAIN=index.js
+MEMORY=1024
+VERSION=24.15.0
+LANGUAGE=node
+CUSTOM_COMMAND=node index.js
+SUBDOMAIN=backbone
+APPID=8c46bfa7-d812-435d-aded-d79c51d74157
